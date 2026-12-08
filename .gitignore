@@ -1,0 +1,9 @@
+# Simulation outputs
+results_all_figures.mat
+*.png
+
+# MATLAB
+*.asv
+*.m~
+*.mex*
+slprj/
